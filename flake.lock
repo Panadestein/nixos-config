@@ -145,11 +145,11 @@
     "emacs-config": {
       "flake": false,
       "locked": {
-        "lastModified": 1796494856,
-        "narHash": "sha256-I90jFxIxSzljiNC3pHsMgWNFXYLSyFWMP10yAPqW7Vc=",
+        "lastModified": 1796500152,
+        "narHash": "sha256-oi2FygxOAXabL7grD+hs5nDrNLXrW8merh/XBju1kDQ=",
         "owner": "Panadestein",
         "repo": "emacsd",
-        "rev": "6630811148d5cc2236b8d72602124d2dde5e1f8e",
+        "rev": "c4a1a28c308813d404e809f5b5cff9c5e44dec48",
         "type": "github"
       },
       "original": {
