@@ -41,7 +41,7 @@ in
     grc
     jq
     lolcat
-    nvtopPackages.amd
+    nvtop
     poppler-utils
     ripgrep
     sd
